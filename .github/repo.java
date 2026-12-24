@@ -2,7 +2,7 @@
 // https://github.com/octokit/core.js#readme
 const octokit = new Octokit({
   auth: 'sha1'
-})
+}) 
 
 await octokit.request('PATCH /repos/{owner}/{repo}', {
   owner: 'OWNER',
