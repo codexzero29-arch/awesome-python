@@ -1,6 +1,6 @@
 ## What is this Python project?
 
-Describe features.
+Describe features.ิ
 
 ## What's the difference between this Python project and similar ones?
 
